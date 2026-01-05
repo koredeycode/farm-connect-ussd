@@ -250,3 +250,13 @@ Congratulations! You have just built a functional telecom application. The beaut
 Happy Coding!
 
 ---
+
+## Get the Full Source Code
+
+Want to dive deeper or use this as a starting point for your own project?
+
+**[⭐ Star the GitHub Repository](https://github.com/koredeycode/farm-connect-ussd)**
+
+Clone, fork, and contribute! If you found this tutorial helpful, give the repo a star—it helps more developers discover USSD development.
+
+---
